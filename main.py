@@ -1,8 +1,8 @@
 """One line: the funniest excuse for being late.
 
-Deadpan and specific: breakfast achieves sentience and immediately
-turns into a career review. The twist is saved for the final clause,
-and the punchline lands on the last words.
+Rebuilt after round 1: a fresh mechanism, no hostage negotiation.
+Breakfast achieves sentience and turns into a career review, with
+the punchline saved for the very last words of the line.
 """
 
 import os
